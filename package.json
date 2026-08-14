@@ -1,0 +1,32 @@
+{
+  "name": "nebula-blog",
+  "version": "1.0.0",
+  "description": "Nebula 星云博客 —— 完整后端 + 管理平台 + 科技风主题的博客系统",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "seed": "node server/seed.js --force",
+    "dev": "node --watch server/index.js",
+    "reset:password": "node scripts/reset-password.js",
+    "test": "node scripts/verify.js && node scripts/smoke.js",
+    "test:security": "node scripts/test-security.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "blog",
+    "express",
+    "admin",
+    "tech-theme",
+    "nebula"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jsdom": "^30.0.1"
+  }
+}
